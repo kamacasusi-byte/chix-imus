@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CHIX – Affordable Chicken Rice Meals in Imus Cavite</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.257.0/dist/lucide.min.js"></script>
+</head>
+<body class="bg-[#F5EFE6] text-slate-900 antialiased min-h-screen flex items-center justify-center">
+  
+  <div id="root" class="text-center">
+    <h1 class="text-4xl font-bold text-orange-600 mb-2">CHIX</h1>
+    <p class="text-lg">Affordable & Flavorful Chicken Rice Meals</p>
+    <p class="text-sm text-gray-500">Imus, Cavite</p>
+  </div>
+
+  <a href="https://www.facebook.com/share/183zWH7Z4u/" target="_blank" class="fixed bottom-6 right-6 flex items-center gap-2 bg-[#E65C00] text-white px-6 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform z-50 font-bold decoration-none">
+    <i data-lucide="shopping-cart"></i>
+    <span>Order on Facebook</span>
+  </a>
+
+  <script>lucide.createIcons();</script>
+</body>
+</html>
